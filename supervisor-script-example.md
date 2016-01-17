@@ -5,7 +5,7 @@ command=/opt/xbt-tracker/xbt_tracker
 user=xbt
 stdout_logfile=/opt/xbt-tracker/logs/xbt_tracker.stdout.log
 stderr_logfile=/opt/xbt-tracker/logs/xbt_tracker.sterr.log
-directory="/opt/xbt-tracker/"
+directory=/opt/xbt-tracker/
 
 process_name=%(program_name)s
 numprocs=1
